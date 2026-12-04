@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poster Competition — ESCAPE UI 2026</title>
+  <!-- Load Google Fonts & Bootstrap Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+  <!-- placeholder buat navbar dari layout.js -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- hero section poster -->
+  <section class="comp-hero">
+    <img src="./assets/chess-king.svg" alt="Chess King" class="svg-decor decor-king">
+    <img src="./assets/chess-horse.svg" alt="Chess Horse" class="svg-decor decor-horse">
+
+    <div class="container comp-hero-content">
+      <h1>Poster<br>Competition</h1>
+      <p class="comp-hero-sub">Open for Public!</p>
+
+      <div class="hero-buttons">
+        <a href="#reg-fee" class="btn btn-orange-gradient">Regist Now!</a>
+        <a href="https://s.id/Guidebook-Poster-ESCAPEUI2026" target="_blank" class="btn btn-outline btn-glass">Guidebook <i class="bi bi-file-earmark-text"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- banner tema utama & penjelasan -->
+  <section class="comp-theme-section">
+    <div class="container">
+      <div class="theme-banner">
+        “Strategi dan Implementasi Generasi Muda dalam Menghadapi Transformasi Digital, Sosial, Ekonomi, dan Lingkungan menuju Masa Depan Berkelanjutan”
+      </div>
+
+      <div class="comp-main-theme-grid">
+        <div class="cmt-label">Main Theme</div>
+        <div class="cmt-desc">
+          <strong>Poster Competition ESCAPE UI 2026</strong> merupakan kompetisi poster ilmiah digital tingkat nasional bagi masyarakat umum berusia 16–25 tahun di seluruh Indonesia. Mengangkat tiga pilar utama pembangunan berkelanjutan—yaitu SDM unggul, ekonomi inklusif, dan lingkungan berkelanjutan—kompetisi ini menjadi wadah bagi generasi muda untuk menyalurkan ide inovatif serta pesan inspiratif secara visual demi mengedukasi masyarakat dan menciptakan masa depan yang lebih inklusif serta berkelanjutan.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- grid 4 sub-tema -->
+  <section class="subtheme-section">
+    <div class="container">
+      <h2 class="comp-section-title">Sub-theme</h2>
+
+      <div class="subtheme-grid">
+        <div class="subtheme-card">
+          <h3>Tantangan Generasi Z &amp; Digital</h3>
+          <p>Solusi kreatif agar transformasi digital menjadi sarana pengembangan diri tanpa menggerus kesehatan mental dan jati diri.</p>
+        </div>
+
+        <div class="subtheme-card">
+          <h3>Adaptasi Kewirausahaan Lokal</h3>
+          <p>Sinergi teknologi dan kearifan lokal untuk memperkuat daya saing UMKM di tengah pesatnya transformasi ekonomi digital.</p>
+        </div>
+
+        <div class="subtheme-card">
+          <h3>Solidaritas Sosial Era Digital</h3>
+          <p>Gagasan membangun kepedulian dan aksi nyata lintas kelompok guna mengatasi arus individualisme di tengah budaya media sosial.</p>
+        </div>
+
+        <div class="subtheme-card">
+          <h3>Aksi Kolaboratif Lingkungan</h3>
+          <p>Upaya kolaboratif lintas komunitas untuk menggeser tren kesadaran gaya hidup hijau menjadi tindakan nyata yang berdampak berkelanjutan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- syarat dan ketentuan -->
+  <section id="toa" class="toa-section">
+    <div class="container toa-container">
+      <h2 class="comp-section-title">Term of Agreement</h2>
+      <ol class="toa-list">
+        <li>Peserta merupakan Warga Negara Indonesia (WNI) berumur 16–25 tahun, dibuktikan dengan mengirimkan 1 lembar scan kartu identitas mahasiswa, kartu pelajar, atau KTP.</li>
+        <li>Peserta perlombaan bersifat individu.</li>
+        <li>Setiap peserta hanya boleh mendaftar satu kali.</li>
+        <li>Poster merupakan karya orisinal peserta yang belum pernah dipublikasikan dan belum pernah diikutsertakan dalam perlombaan sebelumnya.</li>
+        <li>Peserta hanya boleh mengikuti satu cabang kompetisi ESCAPE UI 2026.</li>
+        <li>Peserta wajib mengisi data pada tautan pendaftaran dan mengirimkan berkas sesuai format yang telah ditentukan.</li>
+        <li>Keputusan dewan juri bersifat mutlak dan tidak dapat diganggu gugat.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- kartu biaya pendaftaran per batch -->
+  <section id="reg-fee" class="reg-fee-section">
+    <div class="container">
+      <h2 class="comp-section-title">Registration Fee</h2>
+
+      <div class="fee-grid">
+        <!-- early bird -->
+        <div class="fee-card closed">
+          <div>
+            <span class="fee-batch">Early Bird Registration</span>
+            <span class="fee-date">25 Oct – 4 Nov 2026</span>
+          </div>
+          <div class="fee-price">Rp60.000</div>
+          <button class="btn-fee" disabled>SOLD OUT</button>
+        </div>
+
+        <!-- batch 1 -->
+        <div class="fee-card closed">
+          <div>
+            <span class="fee-batch">Batch 1 Registration</span>
+            <span class="fee-date">5 Nov – 30 Nov 2026</span>
+          </div>
+          <div class="fee-price">Rp80.000</div>
+          <button class="btn-fee" disabled>SOLD OUT</button>
+        </div>
+
+        <!-- batch 2 yang lagi buka -->
+        <div class="fee-card active">
+          <div>
+            <span class="fee-batch">Batch 2 Registration</span>
+            <span class="fee-date">1 Dec – 27 Dec 2026</span>
+          </div>
+          <div class="fee-price">Rp90.000</div>
+          <a href="https://s.id/Registrasi-Poster-ESCAPEUI2026" target="_blank" class="btn-fee">REGISTER NOW</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- vertical timeline lomba -->
+  <section class="v-timeline-section">
+    <img src="./assets/Union.svg" alt="" class="svg-decor decor-union">
+
+    <div class="container">
+      <h2 class="comp-section-title">Competition Timeline</h2>
+
+      <div class="v-timeline">
+        <!-- step 1 -->
+        <div class="v-tl-item left">
+          <span class="v-tl-dot"></span>
+          <div class="v-tl-content">
+            <h3>Registration</h3>
+            <p class="v-tl-date">25 October – 27 December 2026</p>
+          </div>
+        </div>
+
+        <!-- step 2 -->
+        <div class="v-tl-item right">
+          <span class="v-tl-dot"></span>
+          <div class="v-tl-content">
+            <h3>Mentoring Session</h3>
+            <p class="v-tl-date">25 October – 27 December 2026</p>
+          </div>
+        </div>
+
+        <!-- step 3 -->
+        <div class="v-tl-item left">
+          <span class="v-tl-dot"></span>
+          <div class="v-tl-content">
+            <h3>Preliminary Stage:<br>Full Paper Essay</h3>
+            <div class="v-tl-sub">
+              <strong>Submission:</strong> <span>1 November 2026 – 7 Januari 2027</span><br>
+              <strong>Scoring Phase:</strong> <span>8 Januari – 16 Januari 2027</span><br>
+              <strong>TOP-5 Finalist Announcement:</strong> <span>19 Januari 2027</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- step 4 -->
+        <div class="v-tl-item right">
+          <span class="v-tl-dot"></span>
+          <div class="v-tl-content">
+            <h3>Final Stage:<br>Presentation</h3>
+            <div class="v-tl-sub">
+              <strong>Slides Submission:</strong> <span>21 Januari – 10 Februari 2027</span><br>
+              <strong>Presentation Session:</strong> <span>12 Februari 2027</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- step 5 -->
+        <div class="v-tl-item left">
+          <span class="v-tl-dot"></span>
+          <div class="v-tl-content">
+            <h3>Winner Awarding</h3>
+            <p class="v-tl-date">12 Februari 2027</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- kontak panitia -->
+  <section id="cp" class="cp-section">
+    <div class="container">
+      <h2 class="comp-section-title">For More Info:</h2>
+
+      <div class="cp-grid">
+        <div class="cp-card">
+          <h3>Ermala Dewi Raharyuli</h3>
+          <div class="cp-row">
+            <span>Line</span>
+            <a href="https://line.me/ti/p/~@understandmeplease" target="_blank">@understandmeplease</a>
+          </div>
+          <div class="cp-row">
+            <span>WhatsApp</span>
+            <a href="https://wa.me/6285740126400" target="_blank">085740126400</a>
+          </div>
+        </div>
+
+        <div class="cp-card">
+          <h3>Bintang Azzahra</h3>
+          <div class="cp-row">
+            <span>Line</span>
+            <a href="https://line.me/ti/p/~@bintangzhr12" target="_blank">@bintangzhr12</a>
+          </div>
+          <div class="cp-row">
+            <span>WhatsApp</span>
+            <a href="https://wa.me/6281809740270" target="_blank">081809740270</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- placeholder footer -->
+  <div id="footer-placeholder"></div>
+
+  <script src="./components/layout.js"></script>
+</body>
+</html>
