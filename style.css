@@ -1407,6 +1407,25 @@ body {
 .hamburger-btn {
   display: none;
 }
+@media (max-width: 1024px) {
+  .hero {
+    min-height: auto;
+    max-height: none;
+    padding: 150px 0 160px;
+  }
+
+  .hero-king {
+    width: 110px;
+    left: 8%;
+    bottom: 80px;
+  }
+
+  .hero-horse {
+    width: 95px;
+    right: 8%;
+    top: 110px;
+  }
+}
 
 @media (max-width: 900px) {
   html {
