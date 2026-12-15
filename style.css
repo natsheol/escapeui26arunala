@@ -1,5 +1,5 @@
 /* =========================================================
-   1. VARIABLES, RESET & BASE STYLES
+1. VARIABLES, RESET & BASE STYLES
    ========================================================= */
 :root {
   --bg-dark: #070b24;
@@ -43,7 +43,7 @@ body {
 }
 
 /* =========================================================
-   2. REUSABLE BUTTONS (Default, Hover, Active)
+2. REUSABLE BUTTONS (Default, Hover, Active)
    ========================================================= */
 .btn {
   display: inline-flex;
@@ -178,7 +178,7 @@ body {
 }
 
 /* =========================================================
-   3. NAVBAR & LOGO
+3. NAVBAR & LOGO
    ========================================================= */
 .logo-group {
   display: inline-flex;
@@ -283,7 +283,7 @@ body {
 }
 
 /* =========================================================
-   4. LANDING PAGE SECTIONS (index.html)
+4. LANDING PAGE SECTIONS (index.html)
    ========================================================= */
 .hero {
   position: relative;
@@ -623,7 +623,7 @@ body {
 }
 
 /* =========================================================
-   5. HALAMAN DETAIL LOMBA (YEC, IEC, POSTER)
+5. HALAMAN DETAIL LOMBA (YEC, IEC, POSTER)
    ========================================================= */
 .comp-hero {
   position: relative;
@@ -1002,7 +1002,7 @@ body {
 }
 
 /* =========================================================
-   6. JOURNEY PAGE (journey.html)
+6. JOURNEY PAGE (journey.html)
    ========================================================= */
 .journey-hero {
   position: relative;
@@ -1319,7 +1319,7 @@ body {
 }
 
 /* =========================================================
-   7. FOOTER
+7. FOOTER
    ========================================================= */
 .footer {
   background: rgba(247, 247, 247, 0.1);
@@ -1401,12 +1401,13 @@ body {
 }
 
 /* =========================================================
-   8. HAMBURGER & RESPONSIVE BREAKPOINTS
+8. HAMBURGER & RESPONSIVE BREAKPOINTS
    ========================================================= */
 .nav-toggle,
 .hamburger-btn {
   display: none;
 }
+
 @media (max-width: 1024px) {
   .hero {
     min-height: auto;
