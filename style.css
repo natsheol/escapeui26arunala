@@ -288,8 +288,8 @@ body {
 .hero {
   position: relative;
   min-height: 680px;
-  max-height: 820px; /* Mencegah hero melar berlebihan di layar tinggi/tablet */
-  padding: 160px 0 180px; /* Memberi ruang pas untuk papan catur di bawah */
+  max-height: 820px;
+  padding: 160px 0 180px;
   display: flex;
   flex-direction: column;
   align-items: center;
