@@ -29,7 +29,7 @@ html {
 body {
   font-family: 'Poppins', sans-serif;
   background-color: #000000;
-  background-image: radial-gradient(circle at 50% 25%, #000666 0%, #000000 85%);
+  background-image: radial-gradient(circle at 50% 20%, #00087a 0%, #000336 48%, #000000 92%);
   background-attachment: fixed;
   color: var(--text-main);
   overflow-x: hidden;
@@ -293,7 +293,7 @@ body {
   flex-direction: column;
   align-items: center;
   text-align: center;
-  background: radial-gradient(circle at 50% 35%, #000666 0%, #000000 85%);
+  background: transparent;
   overflow: hidden;
 }
 
@@ -362,7 +362,7 @@ body {
 /* About Section */
 .about-section {
   padding: 100px 0;
-  background: radial-gradient(circle at 50% 50%, #000666 0%, #000000 85%);
+  background: transparent;
 }
 
 .about-grid {
@@ -488,7 +488,7 @@ body {
   position: relative;
   padding: 90px 0;
   text-align: center;
-  background: radial-gradient(circle at 50% 50%, #000666 0%, #000000 85%);
+  background: transparent;
   overflow: hidden;
 }
 
@@ -628,7 +628,7 @@ body {
   position: relative;
   padding: 170px 0 90px;
   text-align: center;
-  background: radial-gradient(circle at 50% 35%, #000666 0%, #000000 85%);
+  background: transparent;
   overflow: hidden;
 }
 
@@ -838,7 +838,6 @@ body {
 }
 
 .fee-card.active .btn-fee {
-  
   border: 1px solid rgba(255, 255, 255, 0.5);
   color: #ffffff;
   box-shadow: 0 6px 18px rgba(230, 126, 34, 0.35);
@@ -1661,14 +1660,17 @@ body {
     justify-content: center;
   }
 
-  /* TIMELINE HORIZONTAL SCROLL DI HP */
+  /* TIMELINE MOBILE */
   .timeline-svg-wrapper {
-    overflow-x: auto;
-    padding-bottom: 12px;
+    width: 100%;
+    overflow: visible;
+    padding-bottom: 0;
   }
 
   .timeline-diagram-svg {
-    min-width: 620px;
+    width: 100%;
+    min-width: 0;
+    height: auto;
   }
 
   /* JOURNEY MOBILE */
@@ -1683,16 +1685,6 @@ body {
   }
 
   /* FOOTER MOBILE: BRAND ATAS, NAVIGATION & INFORMATION 2 KOLOM, CONTACT US BAWAH */
-  .footer-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 28px 20px;
-  }
-
-  .footer-brand,
-  .footer-col:last-child {
-    grid-column: 1 / -1;
-  }
-
   .footer-grid {
     grid-template-columns: 1fr 1fr;
     gap: 28px 20px;
