@@ -16,7 +16,7 @@ const NAVBAR_HTML = `
 
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
-      <li><a href="index.html#about">About Us</a></li>
+      <li><a href="journey.html">About Us</a></li>
       <li class="dropdown">
         <a href="index.html#competitions">Competitions ▾</a>
         <ul class="dropdown-menu">
